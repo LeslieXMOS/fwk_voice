@@ -1,0 +1,7 @@
+set(LIB_NAME lib_aec)
+set(LIB_VERSION 3.3.0)
+set(LIB_INCLUDES api src)
+set(LIB_DEPENDENT_MODULES "lib_xcore_math")
+set(LIB_COMPILER_FLAGS -Os)
+
+XMOS_REGISTER_MODULE()
